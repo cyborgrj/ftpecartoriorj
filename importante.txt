@@ -1,0 +1,3 @@
+pyinstaller --noconsole --onedir --icon=FTPeCartorioRJ.ico --name=FTPeCartorioRJ --add-data "FTPeCartorioRJ.ico;." main_window.py
+
+usei o inno setup para fazer o instalador, o script está na raiz do projeto com extensão ".iss"

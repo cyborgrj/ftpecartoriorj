@@ -1,0 +1,16 @@
+BEM-VINDO AO INSTALADOR DO FTP E-CARTÓRIORJ
+
+Este assistente guiará você na instalação do sistema automatizado de envios FTP para o e-CartórioRJ.
+
+Sobre o sistema:
+Esta ferramenta foi desenvolvida para agilizar e dar segurança ao processo de upload de arquivos (pares de PDF e XML) para os servidores do e-CartórioRJ, utilizando criptografia de ponta a ponta e auditoria de arquivos órfãos.
+
+Antes de continuar, certifique-se de que:
+
+Você possui as credenciais (Usuário e Senha) de acesso ao FTP fornecidas pela administração.
+
+O computador possui acesso à rede local onde os arquivos gerados pelo MAS são salvos (ex: \\SERVIDOR_MAS\mas).
+
+O seu firewall ou antivírus permite conexões de saída na porta 21 (FTP).
+
+Clique em "Avançar" para prosseguir com a instalação rápida.

@@ -1,0 +1,19 @@
+CONTRATO DE LICENÇA DE USO DE SOFTWARE
+Programa: FTP e-CartórioRJ
+Desenvolvedor: Eduardo Rossini (2026)
+
+Leia atentamente os termos abaixo antes de prosseguir com a instalação. Ao instalar e utilizar este software, você concorda com todos os termos desta licença.
+
+1. CONCESSÃO DE LICENÇA E USO RESTRITO
+Este software é classificado como "Freeware de Uso Interno". O autor concede a você o direito não exclusivo de instalar e utilizar este programa exclusivamente nas dependências e para as operações do Cartório. É terminantemente proibida a distribuição, venda, aluguel, ou repasse deste software a terceiros fora do escopo desta serventia.
+
+2. GRATUIDADE
+Este software foi desenvolvido de forma independente e é fornecido sem nenhum custo, taxa de licenciamento ou cobrança embutida para o cartório.
+
+3. ISENÇÃO DE GARANTIAS E RESPONSABILIDADE
+O FTP e-CartórioRJ é fornecido "no estado em que se encontra" (AS IS), sem garantias de qualquer natureza, expressas ou implícitas. O uso do software é de inteira e exclusiva responsabilidade do usuário.
+
+Em nenhuma hipótese o desenvolvedor, Eduardo Rossini, será responsabilizado por danos diretos, indiretos, incidentais, perda de dados, falhas de envio, interrupção de negócios ou quaisquer outros prejuízos decorrentes do uso ou da incapacidade de uso deste software. O usuário assume o compromisso de conferir os retornos e garantir que os envios foram processados corretamente pelo servidor de destino.
+
+4. DIREITOS AUTORAIS
+Todos os direitos autorais e de propriedade intelectual relativos a este software pertencem ao seu desenvolvedor. É proibida a engenharia reversa, descompilação ou modificação do código original.

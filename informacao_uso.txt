@@ -1,0 +1,20 @@
+INSTALAÇÃO CONCLUÍDA COM SUCESSO!
+
+O FTP e-CartórioRJ já está instalado e pronto para uso no seu computador. Um atalho foi criado na sua Área de Trabalho para facilitar o acesso.
+
+Primeiros Passos (Configuração Inicial):
+
+Dê um duplo clique no atalho "FTP e-CartórioRJ" na sua Área de Trabalho para abrir o sistema.
+
+Na coluna da esquerda, localize o painel de Configurações.
+
+Preencha o seu Nome de usuário e Senha do FTP (você pode usar o ícone de 'olho' para conferir se digitou corretamente).
+
+Na coluna da direita, confirme ou ajuste o Caminho da pasta MAS (onde os PDFs e XMLs são gerados diariamente).
+
+Clique no botão azul Salvar Configurações. O sistema memorizará seus dados com segurança e você não precisará preenchê-los novamente.
+
+Como enviar seus arquivos diários:
+Selecione a data desejada no calendário, clique em "Listar Arquivos" para que o sistema valide os pares (PDF + XML) e, se estiver tudo correto, clique em "Enviar Arquivos".
+
+Desenvolvido por Eduardo Rossini - 2026.

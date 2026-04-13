@@ -1,0 +1,30 @@
+# Ambientes Virtuais
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Cache e Arquivos Compilados do Python
+__pycache__/
+*.egg-info/
+*.egg
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Arquivos do PyInstaller (Executáveis)
+build/
+dist/
+*.spec
+
+# Nosso Instalador Final do Inno Setup e Logs
+Instalador_*.exe
+Output/
+*.tmp
+crash_log.txt
+
+# Configurações Locais (Para não vazar senhas de teste)
+appSettings.json
